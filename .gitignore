@@ -1,0 +1,27 @@
+# CMake & Build artifacts
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+Makefile
+cmake_install.cmake
+*.ninja
+.ninja_*
+
+# Compiled firmware outputs
+*.uf2
+*.elf
+*.bin
+*.hex
+*.dis
+*.map
+*.o
+*.d
+*.a
+
+# Clangd / LSP / Editor files
+.cache/
+compile_commands.json
+*.swp
+*.swo
+*~
